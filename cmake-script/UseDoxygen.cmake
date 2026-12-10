@@ -20,6 +20,8 @@ set(sphinx_conf ${CMAKE_CURRENT_SOURCE_DIR}/docs/source/conf.py)
 
 configure_file(${doxyfile_in} ${doxyfile} @ONLY)
 
+execute_process(COMMAND git tag)
+
 # get last tb2 version from tag
 execute_process(COMMAND git describe --abbrev=0 --tags --match "v*" --always
 WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
