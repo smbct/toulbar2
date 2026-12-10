@@ -19,6 +19,8 @@ jobs:
 
       - name: "Checkout"
         uses: actions/checkout@v6
+        with:
+          fetch-tags: true
 
       - name: "Cache"
         uses: actions/cache@v4
