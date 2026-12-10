@@ -36,7 +36,7 @@ jobs:
         run: |
           git config --global --add safe.directory /__w/toulbar2/toulbar2
           mkdir -p build && cd build
-          cmake -DBUILD_API_DOC=ON -DBUILD_SPHINX_DOC=ON .. && make doc
+          cmake -DBUILD_API_DOC=ON .. && make doc
           cd /docs/docs && make docs
 
       - name: "Deploy on Github Pages (ghp-import)"
